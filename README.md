@@ -1,12 +1,3 @@
-# 🔗 Introduction to LangChain - Python
-
-## Introduction
-
-Welcome to LangChain Academy's **Introduction to LangChain** course!
-
-This repository is the companion to the course located [HERE](https://academy.langchain.com/courses/foundation-introduction-to-langchain-python).
-
----
 
 ## 🚀 Setup
 
